@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Critical Solutions LLC</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: #0b0f19;
+      color: #e5e7eb;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: rgba(11,15,25,0.8);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    header .logo img {
+      height: 40px;
+    }
+
+    header .logo span {
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    nav a {
+      color: #e5e7eb;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 400;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #60a5fa;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 120px 20px;
+      background: radial-gradient(circle at top, #1e3a8a, #0b0f19);
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      color: #9ca3af;
+    }
+
+    .btn {
+      margin-top: 25px;
+      padding: 12px 26px;
+      background: linear-gradient(90deg, #3b82f6, #06b6d4);
+      border: none;
+      border-radius: 30px;
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      opacity: 0.85;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 80px 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 28px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 25px;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #60a5fa;
+    }
+
+    #contact p {
+      text-align: center;
+      margin: 10px 0;
+      color: #9ca3af;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      color: #6b7280;
+    }
+
+    @media (max-width: 600px) {
+      .hero h2 { font-size: 30px; }
+      header { flex-direction: column; gap: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="CriticalLogo_v2.jpg" alt="Critical Solutions Logo">
+    <span>Critical Solutions LLC</span>
+  </div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Modern Technology Solutions for Critical Operations</h2>
+  <p>We deliver high-performance services, installations, and infrastructure solutions designed for reliability and growth.</p>
+  <a href="#contact" class="btn">Request a Quote</a>
+</section>
+
+<section id="about" class="container">
+  <h2>About Us</h2>
+  <p style="text-align:center; max-width:700px; margin:auto; color:#9ca3af;">
+    Critical Solutions LLC provides advanced technical services and infrastructure solutions across Puerto Rico. We focus on efficiency, precision, and long-term reliability for every project.
+  </p>
+</section>
+
+<section id="services" class="container">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Technical Services</h3>
+      <p>System maintenance, diagnostics, and professional support tailored to your operations.</p>
+    </div>
+    <div class="card">
+      <h3>Installations</h3>
+      <p>End-to-end installation of critical infrastructure, equipment, and technology systems.</p>
+    </div>
+    <div class="card">
+      <h3>Product Sales</h3>
+      <p>Reliable sourcing and supply of high-quality technology products and components.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="container">
+  <h2>Contact</h2>
+  <p>Email: sales@criticalsolutionspr.com</p>
+  <p>Phone: 787-944-6046</p>
+  <p>Puerto Rico</p>
+</section>
+
+<footer>
+  <p>&copy; 2026 Critical Solutions LLC. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
